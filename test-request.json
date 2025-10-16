@@ -1,0 +1,18 @@
+{
+  "email": "22f2000167@ds.study.iitm.ac.in",
+  "secret": "22f2000167_is_my_secret",
+  "task": "llm-deployment-project",
+  "round": 1,
+  "nonce": "test-nonce-abc123",
+  "brief": "Create a simple responsive HTML page with Bootstrap 5. Show 'Hello LLM Deployment!' in a large blue h1 tag centered on the page. Add a button that shows an alert when clicked.",
+  "checks": [
+    "Page loads successfully",
+    "Has Bootstrap 5 from CDN",
+    "H1 tag contains 'Hello LLM!'",
+    "H1 is blue colored",
+    "Has a clickable button",
+    "Button shows alert on click"
+  ],
+  "evaluation_url": "https://httpbin.org/post",
+  "attachments": []
+}
